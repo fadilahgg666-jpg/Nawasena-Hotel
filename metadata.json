@@ -1,0 +1,6 @@
+{
+  "name": "Nawasena Hotel — Palace 5 Étoiles Jakarta",
+  "description": "Palace 5 étoiles d'exception au cœur de Jakarta : suites royales, gastronomie indonésienne étoilée, ballrooms, galerie d'art, mini zoo éco-éducatif et conciergerie francophone.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
